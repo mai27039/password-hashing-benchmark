@@ -1,0 +1,18 @@
+# Δημόσιο/μεγάλο dataset — δεν ανεβαίνει
+rockyou*.txt
+rockyou*.tar*
+*.tar.gz
+
+# Αρχεία εργασίας του hashcat
+hash_*.txt
+*.potfile
+*.restore
+hashcat.dictstat2
+
+# Python
+__pycache__/
+*.pyc
+
+# Έξοδοι που παράγονται τοπικά
+phase3_summary.txt
+phase3_curve.csv
